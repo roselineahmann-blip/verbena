@@ -1,0 +1,53 @@
+/* ตั้งค่าพื้นหลังของหน้าจอ */
+body {
+    background-color: #f4efea; /* สีน้ำตาลนวลเหมือนสีโต๊ะไม้ */
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    font-family: 'Sarabun', sans-serif;
+}
+
+/* ตัวแผ่นกระดาษ */
+.paper-container {
+    background-color: #fffdfa; /* สีขาวกระดาษ */
+    width: 400px;
+    min-height: 500px;
+    padding: 40px;
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.05); /* เงาบางๆ */
+    border: 1px solid #eee6d8;
+    position: relative;
+    
+    /* เทคนิคสร้างเส้นบรรทัด */
+    background-image: linear-gradient(#e8dfd0 1px, transparent 1px);
+    background-size: 100% 2.2rem; /* ระยะห่างระหว่างเส้น */
+    line-height: 2.2rem; /* ให้ตัวหนังสือตรงกับเส้น */
+}
+
+/* หัวข้อ */
+.title {
+    font-size: 24px;
+    color: #8d6e63;
+    margin: 0;
+    text-align: center;
+    border-bottom: 2px double #8d6e63;
+    display: inline-block;
+}
+
+.paper-header { text-align: center; margin-bottom: 20px; }
+
+.date { font-size: 12px; color: #bcaaa4; display: block; }
+
+/* เนื้อหา */
+.paper-content {
+    color: #5d4037;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* ท้ายกระดาษ */
+.paper-footer {
+    margin-top: 40px;
+    text-align: right;
+    font-style: italic;
+    color: #a1887f;
+}
